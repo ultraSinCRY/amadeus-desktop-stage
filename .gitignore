@@ -1,0 +1,43 @@
+# Python & env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.lock
+
+# Local runtime config, logs, PIDs & caches (NEVER commit!)
+config.json
+*.log
+*.pid
+.skip_greeting_once
+voice_cache/
+stage_edge_profile/
+last_screen.png
+stage/tools/_verify/
+
+# Large open-source model weights & third-party repos (downloaded by scripts/download_models.py)
+models/
+stage/tha3_repo/
+stage/tools/isnet-anime.onnx
+GPT-SoVITS/
+train_*/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+*.tar.bz2
+*.zip
+
+# Character assets & copyrighted media (keep only .gitkeep placeholders)
+stage/assets/anime/*/*.png
+stage/assets/anime/*/*.jpg
+stage/assets/anime/*/*.jpeg
+stage/assets/anime/*/*.webp
+stage/assets/anime/*/*.mp4
+stage/assets/anime/*/*.webm
+*.wav
+*.mp3
+*.mp4
+*.webm
