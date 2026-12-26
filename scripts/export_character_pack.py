@@ -2,7 +2,7 @@ import argparse
 import os
 import zipfile
 
-DEFAULT_SRC = r"C:\Users\Admin\.gemini\antigravity\scratch\amadeus-assistant"
+DEFAULT_SRC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "character_pack_export.zip")
 
 
