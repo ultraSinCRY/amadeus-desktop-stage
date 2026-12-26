@@ -3,7 +3,7 @@
 > **8GB 显存就能 24 小时挂机的 Windows 11 原生壁纸层二次元 AI 伴侣框架**  
 > **单张立绘免 Live2D 绑骨（`THA3` + `Real-ESRGAN` 实时 `1024×1024`） · 硬件解码无缝循环房间 · 外放直播抗串音（`WASAPI Loopback + WebRTC AEC3`） · 跨端长期记忆**
 
-[English README](README_EN.md) · [第三方开源引用与致谢](THIRD_PARTY_LICENSES.md) · [角色包制作指南](docs/CHARACTER_PACK_GUIDE.md) · [视频推广分镜脚本](docs/VIDEO_PROMO_SCRIPT.md)
+[English README](README_EN.md) · [第三方开源引用与致谢](THIRD_PARTY_LICENSES.md) · [角色包制作指南](docs/CHARACTER_PACK_GUIDE.md) 
 
 ---
 
