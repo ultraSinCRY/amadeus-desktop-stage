@@ -1,0 +1,32 @@
+# Core runtime
+numpy>=1.24,<2.0
+scipy>=1.11
+pillow>=10.0
+aiohttp>=3.9
+requests>=2.31
+psutil>=5.9
+pystray>=0.19
+pygame-ce>=2.5
+sounddevice>=0.4.6
+soundfile>=0.12
+edge-tts>=6.1
+
+# CPU Dual-Engine ASR (0 VRAM)
+sherpa-onnx>=1.10
+faster-whisper>=1.0
+
+# System-level Loopback + WebRTC AEC3 Echo Cancellation (0 VRAM)
+PyAudioWPatch>=0.2.12
+pywebrtc-audio>=0.2.0
+
+# Video loop importer & anime cutout tools
+av>=12.0
+onnxruntime>=1.17
+
+# Windows audio / desktop helpers
+pycaw>=20240210
+comtypes>=1.4
+
+# GPU Neural Rig (install matching CUDA PyTorch separately via scripts/install.bat or pytorch.org)
+# torch
+# torchvision

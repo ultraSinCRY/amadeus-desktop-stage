@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amadeus Stage // LabMem 004</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <!-- 层 1：未来道具研究所自主生活房间视图（10 状态 × 22 动作） -->
+  <div id="room-layer" class="stage-layer">
+    <div id="room-mover" class="scene-mover">
+      <img id="room-img-a" class="scene-img active" alt="" />
+      <img id="room-img-b" class="scene-img" alt="" />
+      <video id="room-vid-a" class="scene-vid" autoplay loop muted playsinline preload="auto"></video>
+      <video id="room-vid-b" class="scene-vid" autoplay loop muted playsinline preload="auto"></video>
+      <canvas id="room-fx-canvas" width="1344" height="756"></canvas>
+    </div>
+    <div id="thought-bubble" class="hidden">
+      <span id="thought-text"></span>
+    </div>
+    <div id="alert-pop" class="hidden">!</div>
+  </div>
+
+  <!-- 层 2：2.5D 分离网格骨骼近景对话视图（大动作幅度 + 发丝/领带物理摆动） -->
+  <div id="portrait-layer" class="stage-layer">
+    <div id="portrait-bg-mover" class="scene-mover">
+      <img id="portrait-bg-img" class="scene-img active dof-bg" src="/assets/anime/rooms/bg_empty_lab.jpg" alt="" />
+    </div>
+    <div id="portrait-fg-mover" class="scene-mover">
+      <canvas id="rig-canvas" width="1344" height="756"></canvas>
+      <canvas id="face-canvas" width="1344" height="756"></canvas>
+    </div>
+  </div>
+
+  <!-- 昼夜光照调色与暗角 -->
+  <div id="tod-overlay"></div>
+  <div id="vignette"></div>
+
+  <!-- 顶部 Amadeus HUD -->
+  <div id="hud-top">
+    <div class="hud-pill">
+      <div class="hud-row">
+        <span id="status-dot" class="dot idle"></span>
+        <span class="hud-title">AMADEUS // LAB MEM 004</span>
+      </div>
+      <div class="hud-meta">
+        <span id="status-text">🔬 实验室 · 核心实验</span>
+        <span class="hud-sep">·</span>
+        <span class="hud-div">1.048596</span>
+        <span class="hud-sep">·</span>
+        <span id="hud-clock">--:--</span>
+      </div>
+      <div id="pose-sub" class="hud-sub">双屏敲键盘记笔记</div>
+    </div>
+  </div>
+
+  <!-- 底部双语字幕 + 实时声纹条 -->
+  <div id="subtitle-wrap" class="hidden">
+    <div class="subtitle-card">
+      <div class="subtitle-header">
+        <span>MAKISE KURISU</span>
+        <div id="waveform">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+      <div id="sub-zh"></div>
+      <div id="sub-ja"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
